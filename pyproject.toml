@@ -1,0 +1,20 @@
+[project]
+name = "easy-logging"
+version = "1.0.0"
+description = "Reusable logging setup helper with console and rotating file handlers."
+readme = "README.md"
+license = "MIT"
+authors = [
+    {name = "Beliy",email = "beliypozhizni@gmail.com"}
+]
+requires-python = ">=3.10"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+packages = [{ include = "easy_logging", from = "src" }]
